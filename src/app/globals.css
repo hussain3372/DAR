@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+/* Default LTR */
+@keyframes slide-ltr {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* RTL (reverse direction) */
+@keyframes slide-rtl {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(50%);
+  }
+}
+
+.animate-slide-ltr {
+  display: flex;
+  width: max-content;
+  animation: slide-ltr 20s linear infinite;
+  gap: 8px;
+}
+
+.animate-slide-rtl {
+  display: flex;
+  width: max-content;
+  animation: slide-rtl 20s linear infinite;
+  gap: 8px;
+}
+
+@keyframes text-slide-ltr {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-slide-text-ltr {
+  display: flex;
+  width: max-content;
+  animation: text-slide-ltr 30s linear infinite;
+  gap: 8px;
+}
+
+.primary-btn {
+  display: flex;
+  padding: 16px 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  background: #e0ff63;
+  border: 1px solid transparent;
+  color: #222;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px; /* 125% */
+  cursor: pointer;
+}
+.primary-btn:hover {
+  background: #d6fa45;
+}
+
+.secondary-btn {
+  display: flex;
+  padding: 16px 20px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px; /* 125% */
+}
+
+.para-class {
+  color: #222;
+  font-size: 14px; /* mobile default */
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.point-heading {
+  color: #000;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.serve {
+  width: 270px;
+  height: 64px;
+  border: 2px solid #054e45;
+  display: flex;
+  justify-content: center;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+/* Hide scrollbar but keep scroll functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+.success-btn {
+  background-color: #054e45;
+  padding: 20px;
+  height: 56px;
+  /* width: 230px; */
+  color: white;
+}
+.success-btn:hover {
+  background-color: #03302b;
+}
